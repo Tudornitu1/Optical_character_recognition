@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OCR Neural Network</title>
+
+    <link rel="stylesheet" type="text/css" href="ocr.css">
+
+    <script src="ocr.js"></script>
+</head>
+
+<body onload="ocrDemo.onLoadFunction()">
+
+    <main id="main-container">
+        <h1>OCR Demo</h1>
+
+        <p class="instructions">
+            Draw a digit (0-9) on the canvas.
+            <br>
+            To train, enter the digit and click "Train". To test, just click "Test".
+        </p>
+
+        <canvas id="canvas" width="200" height="200" aria-label="Digit drawing canvas"></canvas>
+
+        <form name="input" onsubmit="return false;">
+
+            <div class="form-group">
+                <label for="digit">Digit:</label>
+
+                <input id="digit" type="number" min="0" max="9" inputmode="numeric" pattern="[0-9]">
+            </div>
+
+            <div class="button-group">
+                <input type="button" value="Train" class="btn btn-train" onclick="ocrDemo.train()">
+                <input type="button" value="Test" class="btn btn-test" onclick="ocrDemo.test()">
+                <input type="button" value="Reset" class="btn btn-reset" onclick="ocrDemo.resetCanvas();" />
+            </div>
+        </form>
+    </main>
+
+</body>
+
+</html>

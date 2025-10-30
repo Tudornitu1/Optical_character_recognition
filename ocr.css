@@ -1,0 +1,116 @@
+/* Basic page styling */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#main-container {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    width: 320px; /* Gives the container a defined width */
+}
+
+h1 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+.instructions {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 1.5rem;
+    line-height: 1.4;
+}
+
+/* Canvas styling */
+#canvas {
+    /* The canvas background is set to black in the JS, 
+       but a border helps define its space */
+    border: 2px solid #bdc3c7;
+    border-radius: 4px;
+    cursor: crosshair;
+}
+
+/* Form and button styling */
+.form-group {
+    margin: 1.5rem 0;
+}
+
+label {
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-right: 0.5rem;
+}
+
+input[type="number"] {
+    width: 4em; /* Just enough space for digits */
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    text-align: center;
+    /* Hide spinner buttons on number input */
+    -moz-appearance: textfield;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.button-group {
+    display: flex;
+    flex-direction: column; /* Stack buttons vertically */
+    gap: 0.75rem; /* Space between buttons */
+}
+
+.btn,
+input[type="button"] {
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.75rem 1.25rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn:active,
+input[type="button"]:active {
+    transform: translateY(1px); /* Click effect */
+}
+
+/* Specific button colors */
+.btn-train {
+    background-color: #27ae60; /* Green */
+    color: white;
+}
+.btn-train:hover {
+    background-color: #2ecc71;
+}
+
+.btn-test {
+    background-color: #2980b9; /* Blue */
+    color: white;
+}
+.btn-test:hover {
+    background-color: #3498db;
+}
+
+.btn-reset {
+    background-color: #c0392b; /* Red */
+    color: white;
+}
+.btn-reset:hover {
+    background-color: #e74c3c;
+}
